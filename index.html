@@ -10,13 +10,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@500;600&display=swap&subset=vietnamese" rel="stylesheet">
   <style>
     :root {
-      --bg: #F7F3EB;
+      --bg: #FFFFFF;
       --sea: #0D2846;
       --sea-dark: #071A2E;
       --ink: #000000;
       --on-sea: #FFFFFF;
-      --line: #CFC6B4;
-      --band: #ECE5D8;
+      --line: #D6E1EE;
+      --band: #F1F6FC;
       --font-display: 'Lora', Georgia, serif;
       --font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
       --container: 1120px;
@@ -181,8 +181,9 @@
       padding: 0;
       margin: 1.75rem 0 0;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
       gap: 1rem 2rem;
+      max-width: 48rem;
       font-size: 1.05rem;
       font-weight: 500;
     }
