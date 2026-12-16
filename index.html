@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlantech, Công ty TNHH Đại Dương Kiến Tạo</title>
+  <meta name="description" content="Atlantech là tên giao dịch của Công ty TNHH Đại Dương Kiến Tạo, doanh nghiệp đa ngành nghề có trụ sở tại Sài Gòn.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:wght@500;600&display=swap&subset=vietnamese" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F3EB;
+      --sea: #124559;
+      --sea-dark: #0B2E3C;
+      --ink: #000000;
+      --on-sea: #FFFFFF;
+      --line: #CFC6B4;
+      --band: #ECE5D8;
+      --font-display: 'Lora', Georgia, serif;
+      --font-body: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+      --container: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body { margin: 0; }
+
+    h1, h2, h3, p { margin: 0; }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    p { max-width: 62ch; }
+
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 3px solid var(--sea);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .container { padding-inline: 2rem; }
+    }
+
+    /* Thanh đầu trang */
+    .site-header { border-bottom: 1px solid var(--line); }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 4rem;
+    }
+
+    .brand {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .header-link {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      text-underline-offset: 4px;
+      white-space: nowrap;
+    }
+
+    /* Màn hình đầu: dải nền đậm hơn, viền xanh biển ở đáy */
+    .hero {
+      background: var(--band);
+      border-bottom: 6px solid var(--sea);
+      padding-block: 4rem 4.5rem;
+    }
+
+    @media (min-width: 960px) {
+      .hero { padding-block: 6rem 6.5rem; }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      letter-spacing: -0.015em;
+      max-width: 16ch;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero p { font-size: 1.125rem; }
+
+    .hero .legal {
+      margin-top: 2rem;
+      font-weight: 500;
+    }
+
+    /* Các mảng hoạt động */
+    .section { padding-block: 3.5rem; }
+
+    @media (min-width: 960px) {
+      .section { padding-block: 4.5rem; }
+    }
+
+    .section h2 {
+      font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+      margin-bottom: 2rem;
+    }
+
+    .units { border-top: 1px solid var(--sea); }
+
+    .unit {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      padding-block: 1.75rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    @media (min-width: 760px) {
+      .unit {
+        grid-template-columns: 16rem 1fr auto;
+        gap: 2rem;
+        align-items: baseline;
+      }
+    }
+
+    .unit h3 { font-size: 1.35rem; }
+
+    .unit .brand-of {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-top: 0.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sea);
+      color: var(--on-sea);
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      padding: 0.95rem 1.4rem;
+      border-radius: 4px;
+      transition: background-color 0.18s ease;
+    }
+
+    .btn:hover { background: var(--sea-dark); }
+
+    .btn:focus-visible { outline-color: var(--ink); }
+
+    /* Liên hệ */
+    .contact {
+      border-top: 1px solid var(--line);
+    }
+
+    .contact h2 { margin-bottom: 1rem; }
+
+    .contact-lines {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 2.5rem;
+      margin-top: 1.5rem;
+      font-size: 1.05rem;
+      font-weight: 500;
+    }
+
+    .contact-lines a { text-underline-offset: 4px; white-space: nowrap; }
+
+    /* Chân trang */
+    .site-footer {
+      border-top: 1px solid var(--line);
+      padding-block: 2rem;
+      font-size: 0.95rem;
+      color: #1A1A1A;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">Atlantech</a>
+      <a href="#lien-he" class="header-link">Liên hệ</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <h1 id="hero-heading">Atlantech</h1>
+        <p>Atlantech là tên giao dịch của Công ty TNHH Đại Dương Kiến Tạo, doanh nghiệp đa ngành nghề có trụ sở tại Sài Gòn.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="units-heading">
+      <div class="container">
+        <h2 id="units-heading">Các mảng hoạt động</h2>
+
+        <div class="units">
+          <article class="unit">
+            <h3>Quà tặng doanh nghiệp
+              <span class="brand-of">Thương hiệu Quà tặng Đại Dương</span>
+            </h3>
+            <p>Quà Tết và quà tri ân bằng nến thơm handmade, in tên hoặc logo công ty lên tem, hộp và thiệp, giao toàn quốc.</p>
+            <a href="https://gift.atlantech.cv" class="btn">Xem trang quà tặng</a>
+          </article>
+          <!-- MẢNG MỚI: chép nguyên khối article ở trên, đổi tên mảng, mô tả và link -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="lien-he" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Liên hệ</h2>
+        <p>Anh chị cần trao đổi về bất kỳ mảng nào của Atlantech, cứ nhắn Zalo hoặc gọi điện.</p>
+        <div class="contact-lines">
+          <a href="https://zalo.me/0988745418" target="_blank" rel="noopener noreferrer">Zalo 0988745418</a>
+          <a href="tel:0988745418">Gọi 0988745418</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Công ty TNHH Đại Dương Kiến Tạo</p>
+    </div>
+  </footer>
+
+</body>
+</html>
