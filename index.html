@@ -47,6 +47,8 @@
 
     a { color: inherit; }
 
+    .nw { white-space: nowrap; }
+
     :focus-visible {
       outline: 3px solid var(--sea);
       outline-offset: 3px;
@@ -97,9 +99,8 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-size: clamp(1.75rem, 6.4vw, 3.4rem);
       letter-spacing: -0.015em;
-      max-width: 18ch;
       margin-bottom: 1.25rem;
     }
 
@@ -233,7 +234,7 @@
   <main>
     <section class="hero" aria-labelledby="hero-heading">
       <div class="container">
-        <h1 id="hero-heading">Công ty TNHH Đại Dương Kiến Tạo</h1>
+        <h1 id="hero-heading"><span class="nw">Công ty TNHH</span> <span class="nw">Đại Dương Kiến Tạo</span></h1>
         <p>Tên giao dịch Atlantech. Doanh nghiệp đa ngành nghề có trụ sở tại Sài Gòn.</p>
       </div>
     </section>
@@ -271,7 +272,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Công ty TNHH Đại Dương Kiến Tạo · atlantechvn@gmail.com</p>
+      <p><span class="nw">© 2026 Công ty TNHH Đại Dương Kiến Tạo</span> · <span class="nw">atlantechvn@gmail.com</span></p>
     </div>
   </footer>
 
